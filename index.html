@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abubakar Gaming PC | ULTIMATE 3D CONFIGURATION</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        /* --------------------------
+        ULTRA 3D/CYBERPUNK DESIGN & ANIMATION (Responsive)
+        -------------------------- */
+        
+        @keyframes pulseShadow {
+            0% { box-shadow: 0 0 10px rgba(0, 255, 200, 0.4), inset 0 0 5px rgba(0, 255, 200, 0.2); }
+            50% { box-shadow: 0 0 25px rgba(0, 255, 200, 0.8), inset 0 0 10px rgba(0, 255, 200, 0.4); }
+            100% { box-shadow: 0 0 10px rgba(0, 255, 200, 0.4), inset 0 0 5px rgba(0, 255, 200, 0.2); }
+        }
+
+        body {
+            font-family: 'Orbitron', sans-serif; 
+            margin: 0; padding: 0; background-color: #000000; color: #e0e0e0; line-height: 1.6; perspective: 1000px;
+        }
+
+        .container {
+            width: 90%; max-width: 1400px; margin: 0 auto; padding: 20px 0;
+        }
+        
+        /* Global Styles */
+        h2 {
+            font-family: 'Audiowide', cursive; color: #00ffc8; font-size: 3.5em; text-transform: uppercase;
+            letter-spacing: 5px; text-align: center; text-shadow: 0 0 20px #00ffc8; margin-bottom: 70px;
+        }
+        
+        /* Navigation (Now with more links) */
+        header {
+            background: #0d0d0d; box-shadow: 0 8px 30px rgba(0, 0, 0, 0.9); border-bottom: 2px solid #00ffc8;
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; }
+        .logo { color: #00ffc8; font-size: 2em; text-shadow: 0 0 15px #00ffc8; font-weight: 900; }
+        nav ul { list-style: none; display: flex; margin: 0; padding: 0; flex-wrap: wrap; }
+        nav li { margin: 0 8px; }
+        nav a { text-decoration: none; padding: 8px 12px; color: #d0d0d0; transition: color 0.3s, background-color 0.3s; font-size: 0.9em; }
+        
+        /* CTA Button Style */
+        .cta-button {
+            background: #00ffc8; color: #000 !important; box-shadow: 0 0 20px #00ffc8; font-size: 1.2em;
+            padding: 12px 30px; border-radius: 50px; text-transform: uppercase;
+            font-family: 'Audiowide', cursive; transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none; display: inline-block; border: none; cursor: pointer;
+        }
+
+        /* Product Card Grid */
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+        
+        .card {
+            background: #050505; border: 2px solid #1a1a1a; padding: 25px; border-radius: 15px; text-align: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9); transition: transform 0.5s, box-shadow 0.5s;
+            transform-style: preserve-3d;
+        }
+        
+        .card:hover {
+            transform: rotateX(2deg) rotateY(-2deg) translateZ(20px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 1), 0 0 30px #00ffc8;
+        }
+
+        .card img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 15px; border: 1px solid #333; opacity: 0.9;}
+
+        /* Component Section Style */
+        .component-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 50px;
+        }
+        .comp-card {
+            background-color: #0c0c0c; padding: 30px; border: 1px solid #222; border-radius: 10px; text-align: center;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        .comp-card:hover {
+            border-color: #00ffc8; box-shadow: 0 0 20px rgba(0, 255, 200, 0.5);
+        }
+        .comp-card i {
+            font-size: 3em; color: #00ffc8; text-shadow: 0 0 10px #00ffc8; margin-bottom: 15px;
+        }
+        .comp-card h3 {
+            font-family: 'Audiowide', cursive; color: #fff; margin-top: 0;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 900px) {
+            nav ul { display: none; } /* Hide main menu for simplicity on small screens */
+            .nav-container { justify-content: center; }
+            .logo { font-size: 1.8em; }
+            #hero h2 { font-size: 3em; }
+            .about-content { flex-direction: column; }
+            .about-content img { max-width: 100%; margin-bottom: 30px; }
+            .selector-box div { flex-direction: column; }
+            .selector-box select { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">ABUBAKAR HYPER-RIGS</h1>
+            <nav>
+                <ul>
+                    <li><a href="#hero">HOME</a></li>
+                    <li><a href="#about">ABOUT US</a></li>
+                    <li><a href="#shop">RIGS</a></li>
+                    <li><a href="#components">COMPONENTS</a></li> <li><a href="#peripherals">PERIPHERALS</a></li> <li><a href="#custom">CONFIG</a></li>
+                    <li><a href="#contact">SUPPORT</a></li>
+                </ul>
+            </nav>
+            <div class="nav-buttons">
+                <a href="#" class="auth-button"><i class="fas fa-shopping-cart"></i> CART (0)</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="container">
+            <h2 id="hero-heading">INITIATE HYPER-DOMINATION.</h2>
+            <p style="font-size: 1.8em; color: #999; margin-bottom: 70px; text-align: center; text-shadow: 0 0 5px #000;">Beyond performance. Engineered with zero tolerance for failure.</p>
+            <div style="text-align: center;">
+                <a href="#shop" class="cta-button">ACCESS THE DATABASE (SHOP NOW)</a>
+            </div>
+        </section>
+
+        <section id="about" class="container">
+            <h2><i class="fas fa-microchip"></i> OUR CORE PROTOCOL</h2>
+            <div class="about-content">
+                <img src="https://i.imgur.com/gK9qQ6H.png" alt="Team and Workshop">
+                <div>
+                    <h3 style="color: #00ffc8; font-family: 'Audiowide', cursive; font-size: 1.8em; margin-top: 0;">ENGINEERED FOR EXTREMES</h3>
+                    <p>Abubakar Hyper-Rigs is not just a brand; it's a statement. We bypass standard industry protocols to deliver machines built with military-grade precision and components stress-tested for 24/7 high-load operation. Our mission is to equip the elite with the hardware necessary for true digital domination.</p>
+                    <p>Every system is meticulously hand-assembled in our zero-tolerance clean rooms and monitored by AI-assisted diagnostics before final deployment. Choose a rig, or configure your own destiny.</p>
+                    <a href="#contact" style="color: #00ffc8; text-decoration: none; font-weight: bold;">[VIEW WARRANTY MANIFEST] <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="selector" class="container" style="padding: 50px 0;">
+            <h2><i class="fas fa-filter"></i> REFINE YOUR SEARCH</h2>
+            <div class="selector-box">
+                <div style="display: flex; gap: 30px; justify-content: center;">
+                    <div style="flex: 1;">
+                        <label for="rig-series">SELECT RIG SERIES:</label>
+                        <select id="rig-series" onchange="alert('Fetching Rigs in Series: ' + this.value)">
+                            <option value="all">-- ALL SERIES --</option>
+                            <option value="alpha">Alpha Entry-Point (1080p)</option>
+                            <option value="omega">Omega Core (1440p/Flagship)</option>
+                            <option value="titan">Titan Max (4K/Streaming)</option>
+                            <option value="custom">Custom Prototypes</option>
+                        </select>
+                    </div>
+                    <div style="flex: 1;">
+                        <label for="budget">SELECT BUDGET RANGE:</label>
+                        <select id="budget" onchange="alert('Fetching Rigs under Budget: ' + this.value)">
+                            <option value="any">-- ANY BUDGET --</option>
+                            <option value="1500">$1000 - $1500</option>
+                            <option value="2500">$1500 - $2500</option>
+                            <option value="3500">$2500 - $3500+</option>
+                        </select>
+                    </div>
+                </div>
+                <button onclick="alert('Searching database with selected criteria...')" class="cta-button" style="margin-top: 30px; padding: 10px 30px; font-size: 1.1em;">INITIATE SEARCH</button>
+            </div>
+        </section>
+
+        <section id="shop" class="container" style="background-color: #050505; padding-top: 100px; padding-bottom: 100px;">
+            <h2>FEATURED HYPER-RIGS</h2>
+            <div class="product-grid">
+                <div class="card">
+                    <img src="https://i.imgur.com/8Qp4Z0c.png" alt="Entry Gaming PC">
+                    <h3>[ALPHA] Entry-Point</h3>
+                    <p style="color: #aaa;">Mission critical performance at base level.</p>
+                    <p class="price">$1,099</p>
+                    <button onclick="addToCart('ALPHA Entry-Point')" class="cta-button" style="font-size: 1em; padding: 10px 20px;">DEPLOY UNIT</button>
+                </div>
+
+                <div class="card" style="border: 3px solid #00ffc8; animation: pulseShadow 3s infinite;">
+                    <img src="https://i.imgur.com/k6wMv5S.png" alt="Mid-Range Gaming PC">
+                    <h3>[OMEGA] Flagship Core ⭐</h3>
+                    <p style="color: #fff; font-weight: bold;">RATED #1. Ultimate 1440p/High Refresh.</p>
+                    <p class="price">$1,999</p>
+                    <button onclick="addToCart('OMEGA Flagship Core')" class="cta-button" style="font-size: 1em; padding: 10px 20px;">DEPLOY UNIT</button>
+                </div>
+
+                <div class="card">
+                    <img src="https://i.imgur.com/7y8jN4A.png" alt="4K Gaming PC">
+                    <h3>[TITAN] Max Protocol 🚀</h3>
+                    <p style="color: #aaa;">4K Ultra, VR, and Zero-Lag Streaming.</p>
+                    <p class="price">$3,499</p>
+                    <button onclick="addToCart('TITAN Max Protocol')" class="cta-button" style="font-size: 1em; padding: 10px 20px;">DEPLOY UNIT</button>
+                </div>
+                
+                <div class="card">
+                    <img src="https://i.imgur.com/F0jYt3q.png" alt="Creator PC">
+                    <h3>[APEX] RENDER CORE</h3>
+                    <p style="color: #aaa;">Optimized for 3D and Video Editing.</p>
+                    <p class="price">$2,599</p>
+                    <button onclick="addToCart('APEX RENDER CORE')" class="cta-button" style="font-size: 1em; padding: 10px 20px;">DEPLOY UNIT</button>
+                </div>
+                
+                <div class="card">
+                    <img src="https://i.imgur.com/X4y5l8o.png" alt="Budget PC">
+                    <h3>[LITE] NODE-1</h3>
+                    <p style="color: #aaa;">The essential starting point for modern gaming.</p>
+                    <p class="price">$899</p>
+                    <button onclick="addToCart('LITE NODE-1')" class="cta-button" style="font-size: 1em; padding: 10px 20px;">DEPLOY UNIT</button>
+                </div>
+                
+                <div class="card">
+                    <img src="https://i.imgur.com/0P6sV6f.png" alt="VR Ready PC">
+                    <h3>[VR] LINK DELTA</h3>
+                    <p style="color: #aaa;">Certified for all major VR platforms.</p>
+                    <p class="price">$2,199</p>
+                    <button onclick="addToCart('VR LINK DELTA')" class="cta-button" style="font-size: 1em; padding: 10px 20px;">DEPLOY UNIT</button>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 60px;">
+                 <a href="#selector" class="cta-button" style="background: none; border: 2px solid #00ffc8; color: #00ffc8 !important; box-shadow: 0 0 15px #00ffc8;">VIEW ALL 15 RIGS</a>
+            </div>
+        </section>
+
+        <section id="components" class="container" style="padding: 100px 0; background-color: #0a0a0a; border-top: 5px solid #00ffc8;">
+            <h2><i class="fas fa-cubes"></i> SELECT CORE COMPONENTS</h2>
+            <p style="text-align: center; color: #d0d0d0; max-width: 900px; margin: 0 auto 50px;">Access the modular database. Find individual processors, graphic arrays, and memory modules for your custom build or upgrade.</p>
+            
+            <div class="component-grid">
+                <div class="comp-card">
+                    <i class="fas fa-cpu"></i>
+                    <h3>PROCESSORS (CPU)</h3>
+                    <p style="color: #aaa;">Intel i9 / AMD Ryzen Threadripper</p>
+                    <a href="#" style="color: #00ffc8; text-decoration: none;">[VIEW SERIES]</a>
+                </div>
+                <div class="comp-card">
+                    <i class="fas fa-dice-d20"></i>
+                    <h3>GRAPHIC ARRAYS (GPU)</h3>
+                    <p style="color: #aaa;">NVIDIA RTX / AMD Radeon RX</p>
+                    <a href="#" style="color: #00ffc8; text-decoration: none;">[VIEW SERIES]</a>
+                </div>
+                <div class="comp-card">
+                    <i class="fas fa-memory"></i>
+                    <h3>MEMORY (RAM)</h3>
+                    <p style="color: #aaa;">DDR5 High-Speed Kits</p>
+                    <a href="#" style="color: #00ffc8; text-decoration: none;">[VIEW SERIES]</a>
+                </div>
+                <div class="comp-card">
+                    <i class="fas fa-hdd"></i>
+                    <h3>STORAGE (SSD/NVMe)</h3>
+                    <p style="color: #aaa;">PCIe 4.0/5.0 Zero-Lag SSDs</p>
+                    <a href="#" style="color: #00ffc8; text-decoration: none;">[VIEW SERIES]</a>
+                </div>
+                <div class="comp-card">
+                    <i class="fas fa-fan"></i>
+                    <h3>COOLING SYSTEMS</h3>
+                    <p style="color: #aaa;">Liquid, AIO, and Cryo-Cooling</p>
+                    <a href="#" style="color: #00ffc8; text-decoration: none;">[VIEW SERIES]</a>
+                </div>
+                <div class="comp-card">
+                    <i class="fas fa-power-off"></i>
+                    <h3>POWER SUPPLY (PSU)</h3>
+                    <p style="color: #aaa;">Modular 80+ Titanium Units</p>
+                    <a href="#" style="color: #00ffc8; text-decoration: none;">[VIEW SERIES]</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="peripherals" class="container" style="padding: 100px 0;">
+            <h2><i class="fas fa-keyboard"></i> INTERFACE HARDWARE</h2>
+            <p style="text-align: center; color: #d0d0d0; max-width: 900px; margin: 0 auto 50px;">The connection point between human and machine. Precision keyboards, zero-latency mice, and ultra-high refresh monitors.</p>
+            
+            <div class="component-grid">
+                <div class="comp-card">
+                    <i class="fas fa-keyboard"></i>
+                    <h3>GAMING KEYBOARDS</h3>
+                    <p style="color: #aaa;">Mechanical & Low-Profile</p>
+                    <a href="#" style="color: #00ffc8; text-decoration: none;">[VIEW KEYBOARDS]</a>
+                </div>
+                <div class="comp-card">
+                    <i class="fas fa-mouse-pointer"></i>
+                    <h3>GAMING MOUSE</h3>
+                    <p style="color: #aaa;">Wireless & Ultra-Lightweight</p>
+                    <a href="#" style="color: #00ffc8; text-decoration: none;">[VIEW MICE]</a>
+                </div>
+                <div class="comp-card">
+                    <i class="fas fa-desktop"></i>
+                    <h3>MONITORS</h3>
+                    <p style="color: #aaa;">4K & 360Hz Displays</p>
+                    <a href="#" style="color: #00ffc8; text-decoration: none;">[VIEW MONITORS]</a>
+                </div>
+                <div class="comp-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>HEADSETS & AUDIO</h3>
+                    <p style="color: #aaa;">7.1 Surround Sound Protocol</p>
+                    <a href="#" style="color: #00ffc8; text-decoration: none;">[VIEW AUDIO]</a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="custom" class="container" style="background-color: #0a0a0a; padding: 100px 0; border-top: 2px solid #00ffc8; text-align: center;">
+            <h2>INITIATE CONFIGURATION</h2>
+            <p style="color: #d0d0d0; font-size: 1.2em; max-width: 800px; margin: 0 auto 50px;">Customize every component. Your command is our blueprint. Build a machine that matches your destiny.</p>
+            <a href="#contact" class="cta-button">START CONFIGURATION</a>
+        </section>
+        
+        <section id="contact" class="container" style="padding-top: 100px;">
+            <h2><i class="fas fa-server"></i> SUPPORT TERMINAL</h2>
+            
+            <h3 style="color: #00ffc8; text-align: center; font-family: 'Audiowide', cursive; margin-top: 50px;">Track Command Status</h3>
+            <form id="tracking-form" onsubmit="trackOrder(event)" style="text-align: center; margin-bottom: 70px;">
+                <input type="text" placeholder="ENTER ORDER ID / TRACKING KEY" required style="width: 80%; max-width: 450px; border-radius: 5px 0 0 5px; padding: 15px; background-color: #222; color: #fff; border: 1px solid #00ffc8;">
+                <button type="submit" class="cta-button" style="padding: 15px 30px; border-radius: 0 5px 5px 0; margin-left: -5px;">EXECUTE TRACK</button>
+            </form>
+            <p id="track-status" style="margin-top: 20px; font-weight: bold; color: yellow; display: none; text-align: center; text-shadow: 0 0 10px yellow;">STATUS: PENDING</p>
+            
+            <h3 style="color: #00ffc8; text-align: center; font-family: 'Audiowide', cursive; margin-top: 50px;">Contact Technical Support</h3>
+            <form id="contact-form" style="max-width: 700px; margin: 20px auto; padding: 30px; background-color: #111; border: 1px solid #333; box-shadow: 0 0 25px rgba(0, 255, 200, 0.2);">
+                <input type="text" placeholder="NAME" required style="padding: 12px; margin-bottom: 15px; background-color: #222; color: #fff; border: 1px solid #00ffc8; border-radius: 5px; width: 100%; box-sizing: border-box;">
+                <input type="email" placeholder="ACCESS KEY (EMAIL)" required style="padding: 12px; margin-bottom: 15px; background-color: #222; color: #fff; border: 1px solid #00ffc8; border-radius: 5px; width: 100%; box-sizing: border-box;">
+                <textarea placeholder="MESSAGE / QUERY PROTOCOL" required style="padding: 12px; margin-bottom: 15px; background-color: #222; color: #fff; border: 1px solid #00ffc8; border-radius: 5px; width: 100%; box-sizing: border-box;"></textarea>
+                <button type="submit" class="cta-button" style="width: 100%; font-size: 1.1em; padding: 15px;">SEND TRANSMISSION</button>
+            </form>
+            <p id="form-message" style="color: #00ffc8; margin-top: 20px; display: none; font-weight: bold; text-align: center; text-shadow: 0 0 10px #00ffc8;">✅ TRANSMISSION RECEIVED. STAND BY.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container" style="background-color: #000; padding: 40px 0; border-top: 5px solid #00ffc8; box-shadow: 0 -5px 50px rgba(0, 255, 200, 0.5);">
+            <div class="footer-content" style="display: flex; justify-content: space-between; align-items: flex-start; padding-bottom: 30px;">
+                </div>
+            <p style="text-align: center; color: #555; margin-top: 30px; padding-top: 10px; border-top: 1px solid #222;">
+                <i class="fas fa-copyright"></i> 2025 ABUBAKAR GAMING PC. All Rights Reserved. | System Integrity: Nominal.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Scrolling for Navigation Links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Contact Form Submission Handler (Simulation)
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+            const messageElement = document.getElementById('form-message');
+            messageElement.style.display = 'block';
+            setTimeout(() => {
+                this.reset();
+                messageElement.style.display = 'none';
+            }, 4000);
+        });
+        
+        // Function for "Add to Cart" (Simulation)
+        function addToCart(productName) {
+            alert(`[PROTOCOL CONFIRMED]: ${productName} added to virtual CART. Proceed to CHECKOUT.`);
+        }
+        
+        // Function for "Order Tracking" (Simulation)
+        function trackOrder(event) {
+            event.preventDefault();
+            const trackInput = document.querySelector('#tracking-form input');
+            const trackStatus = document.getElementById('track-status');
+            const trackingNumber = trackInput.value.trim();
+
+            trackStatus.style.display = 'block';
+
+            if (trackingNumber.includes('123')) {
+                trackStatus.style.color = '#00ffc8';
+                trackStatus.innerHTML = `<i class="fas fa-check-circle"></i> ID: ${trackingNumber} | STATUS: **DEPLOYMENT IMMINENT** (Estimated 48 hours).`;
+            } else if (trackingNumber.length > 5) {
+                trackStatus.style.color = '#ff9900';
+                trackStatus.innerHTML = `<i class="fas fa-cogs"></i> ID: ${trackingNumber} | STATUS: **FINAL ASSEMBLY & QA** (72 hours remaining).`;
+            } else {
+                 trackStatus.style.color = 'red';
+                 trackStatus.innerHTML = `<i class="fas fa-exclamation-triangle"></i> ERROR: Invalid Tracking Key. Retrying transmission...`;
+            }
+        }
+    </script>
+</body>
+</html>
